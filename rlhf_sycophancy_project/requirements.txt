@@ -1,0 +1,10 @@
+--index-url https://download.pytorch.org/whl/cpu
+torch
+--extra-index-url https://pypi.org/simple/
+transformers==4.46.3
+datasets
+trl==0.12.2
+peft
+accelerate
+numpy
+scikit-learn
